@@ -58,7 +58,8 @@ var name = 'win';
 `${name}`
 ```
 ### 실습
-'''
+
+```
 I:\>node
 > var a = 3;
 undefined
@@ -73,4 +74,4 @@ undefined
 undefined
 > console.log(d);
 undefined
-'''
+```
