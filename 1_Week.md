@@ -74,4 +74,10 @@ undefined
 undefined
 > console.log(d);
 undefined
+
+파일()
+I:\nodeExam>node repl.js
+__dirname  >>> I:\nodeExam
+__filename >>> I:\nodeExam\repl.js
+
 ```
