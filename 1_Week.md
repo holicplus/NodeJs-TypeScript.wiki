@@ -57,3 +57,20 @@ _ : 최근에 연산 변수값
 var name = 'win';
 `${name}`
 ```
+### 실습
+'''
+I:\>node
+> var a = 3;
+undefined
+> var b =5;
+undefined
+> var c = a + b;
+undefined
+> console.log(c);
+8
+undefined
+> var d = _;
+undefined
+> console.log(d);
+undefined
+'''
