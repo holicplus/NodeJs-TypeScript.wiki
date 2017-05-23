@@ -75,7 +75,7 @@ undefined
 > console.log(d);
 undefined
 
-파일()
+파일([repl.js](https://github.com/holicplus/NodeJs-TypeScript/blob/master/repl.js))
 I:\nodeExam>node repl.js
 __dirname  >>> I:\nodeExam
 __filename >>> I:\nodeExam\repl.js
