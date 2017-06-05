@@ -23,7 +23,7 @@ MS사에서 만들어서 공개한 Javascript에 객체지향의 의미를 부�
 
 
 ### Typescript 파일 변환
-* 파일작성 typescrit001.js(파일[file](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week03/typescript001.ts))
+* 파일작성 ([typescrit001.js](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week03/typescript001.ts))
 ```
   function f() {
     var message = "Hello, world!";
@@ -43,7 +43,7 @@ f();
 ```
 
  node typescript001
- 
+ Hello, world!
 ```
 
 
