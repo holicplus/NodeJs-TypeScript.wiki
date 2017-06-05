@@ -1,4 +1,4 @@
-### Typescript 란[[PPT]](http://prezi.com/lcrsi74bnabx/?utm_campaign=share&utm_medium=copy)
+### Typescript 란[PPT](http://prezi.com/lcrsi74bnabx/?utm_campaign=share&utm_medium=copy)
 MS사에서 만들어서 공개한 순수 Javascript로 변환시켜주는 언어
 
 ### Typescript 장점
