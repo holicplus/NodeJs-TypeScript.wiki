@@ -44,7 +44,8 @@ module.exports.function001 = function () {
 ```
 var sub003 = require("./sub003");
 
-//sub003.funtion003 함수이지만 상위에서 사용시 ()를 빼준다 그렇지 않으면 로딩중에 실행되어 undefined로 할당된다.
+//sub003.funtion003 함수이지만 상위에서 사용시 ()를 빼준다 
+//그렇지 않으면 로딩중에 실행되어 undefined로 할당된다.
 module.exports.function002 = sub003.function004;
 
 module.exports.function003 = function () {
@@ -57,4 +58,12 @@ module.exports.function004 = function () {
 	
 	console.log("sub003`s function!!");
 };
+```
+* 실행
+```
+ node main001
+My name is jw !!!
+sub001`s function!!
+sub003`s function!!
+sub002`s function!!
 ```
