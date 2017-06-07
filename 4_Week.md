@@ -192,7 +192,10 @@ ter of type 'number'.
 * Tuple
 배열에서 하나의 타입으로 통일되는 문제점을 보완하기 위해 나온 배열의 형태
 ```
-ex5)[ts004.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts004.ts)
+ex5)
+```
+[ts004.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts004.ts)
+```
 
 
 let x: [string, number];
@@ -248,7 +251,10 @@ Green
 ```
 또한 enum의 경우 index값을 지정해줄수있다.
 ```
-ex8)[ts007.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts007.ts)
+ex8)
+```
+[ts007.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts007.ts)
+```
 
 enum Color {Red = 1, Green = 2, Blue = 4}
 
