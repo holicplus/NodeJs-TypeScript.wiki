@@ -35,9 +35,9 @@ let list: number[] = [1, 2, 3];
 let list: Array<number> = [1, 2, 3];
 ```
 기존의 배열의 경우 타입이 정해지지 않아서 아무런 데이터나 입력이 가능했다.
-ex01)
-[nomalJS001](11)
 ```
+ex1)
+[nomalJS001](11)
 var testArr = [1,'a', true];
 
 for (var a in testArr) {
@@ -53,8 +53,9 @@ a
 true
 ```
 그러나 typescript로 진행시 명시된 타입과 다르면 안된다.
-ex02)
+
 ```
+ex02)
 let list: Array<number> = [4, '2', 7];
 
 for(var a in list){
@@ -70,9 +71,9 @@ e 'number[]'.
     Type 'string' is not assignable to type 'number'.
 ```
 배열의 추가때도 타입이 일치해야 한다.
-ex03)[ts002](ss)
 
 ```
+ex03)[ts002](ss)
 let list: Array<number> = [4, 2, 7];
 
 list.push(5);
@@ -91,8 +92,9 @@ week04>node ts002.js
 7
 7
 ```
-ex4)
+
 ```
+ex4)
 let list: Array<number> = [4, 2, 7];
 
 list.push('5');
