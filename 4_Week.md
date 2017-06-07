@@ -113,7 +113,6 @@ for (var a in testArr) {
 ```
 결과
 ```
-week04> tsc nomalJS001.ts
 week04> node nomalJS001.js
 1
 a
@@ -256,8 +255,8 @@ console.log(Human[4]);  // Gender
 ```
 실행
 ```
-week04>tsc ts009.ts
-week04>node ts009.js
+week04>tsc ts008.ts
+week04>node ts008.js
 
 Gender
 ```
@@ -266,7 +265,7 @@ Gender
 * any
 어떤 타입인지 모를때 모든 타입이 할당할수있다 Object 타입인듯 하지만 차이점이 있다 해당 내용은 다음시간에..
 ```
-ex9)
+ex10)
 
 let a: any = 4;
 let b = a;
@@ -282,14 +281,14 @@ console.log(b);
 ```
 결과
 ```
-week04>tsc ts008.ts
-week04>node ts008.js
+week04>tsc ts009.ts
+week04>node ts009.js
 4
 5
 true
 ```
 ```
-ex10)
+ex11)
 
 let list: any[] = [1, true, "free"];
 
