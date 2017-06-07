@@ -318,7 +318,7 @@ true
 ```
 ex11)
 ```
-[ts011.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts011.ts)
+[ts010.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts010.ts)
 ```
 
 let list: any[] = [1, true, "free"];
