@@ -103,7 +103,7 @@ let list: Array<number> = [1, 2, 3];
 기존의 배열의 경우 타입이 정해지지 않아서 아무런 데이터나 입력이 가능했다.
 ```
 ex1)
-[nomalJS001](11)
+[nomalJS001.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/nomalJS001.js)
 
 var testArr = [1,'a', true];
 
@@ -121,7 +121,7 @@ true
 그러나 typescript로 진행시 명시된 타입과 다르면 안된다.
 
 ```
-ex02)
+ex02)[ts001.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts001.ts)
 
 let list: Array<number> = [4, '2', 7];
 
@@ -140,7 +140,7 @@ e 'number[]'.
 배열의 추가때도 타입이 일치해야 한다.
 
 ```
-ex03)[ts002](ss)
+ex03)[ts002.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts002.ts)
 
 let list: Array<number> = [4, 2, 7];
 
@@ -162,7 +162,7 @@ week04>node ts002.js
 ```
 
 ```
-ex4)
+ex4)[ts003.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts003.ts)
 
 let list: Array<number> = [4, 2, 7];
 
@@ -182,7 +182,7 @@ ter of type 'number'.
 * Tuple
 배열에서 하나의 타입으로 통일되는 문제점을 보완하기 위해 나온 배열의 형태
 ```
-ex5)
+ex5)[ts004.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts004.ts)
 
 
 let x: [string, number];
@@ -199,7 +199,7 @@ hello
 10
 ```
 ```
-ex6)
+ex6)[ts005.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts005.ts)
 
 let x: [string, number];
 x = ["hello", 10];
@@ -217,7 +217,7 @@ ts005.ts(2,1): error TS2322: Type '[number, string]' is not assignable to type '
 * Enum
 데이터를 열거형으로 사용하기위해 사용되는 데이터의 형태
 ```
-ex7)
+ex7)[ts006.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts006.ts)
 
 
 enum Color {Red, Green, Blue}
@@ -232,7 +232,7 @@ Green
 ```
 또한 enum의 경우 index값을 지정해줄수있다.
 ```
-ex8)
+ex8)[ts007.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts007.ts)
 
 enum Color {Red = 1, Green = 2, Blue = 4}
 
@@ -247,7 +247,7 @@ Green
 ```
 enum 값을 인덱스로도 지정 가능하다. 
 ```
-ex9)
+ex9)[ts008.js](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts008.ts)
 
 enum Human {Man = 4 , Woman = 0 , Gender  = Man | Woman, g = "2212312".length}
 
@@ -265,7 +265,7 @@ Gender
 * any
 어떤 타입인지 모를때 모든 타입이 할당할수있다 Object 타입인듯 하지만 차이점이 있다 해당 내용은 다음시간에..
 ```
-ex10)
+ex10)[ts009.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts009.ts)
 
 let a: any = 4;
 let b = a;
@@ -288,7 +288,7 @@ week04>node ts009.js
 true
 ```
 ```
-ex11)
+ex11)[ts011.ts](https://github.com/holicplus/NodeJs-TypeScript/blob/master/week04/ts011.ts)
 
 let list: any[] = [1, true, "free"];
 
