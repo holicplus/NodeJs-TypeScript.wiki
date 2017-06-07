@@ -38,6 +38,7 @@ let list: Array<number> = [1, 2, 3];
 ```
 ex1)
 [nomalJS001](11)
+
 var testArr = [1,'a', true];
 
 for (var a in testArr) {
@@ -56,6 +57,7 @@ true
 
 ```
 ex02)
+
 let list: Array<number> = [4, '2', 7];
 
 for(var a in list){
@@ -74,6 +76,7 @@ e 'number[]'.
 
 ```
 ex03)[ts002](ss)
+
 let list: Array<number> = [4, 2, 7];
 
 list.push(5);
@@ -95,6 +98,7 @@ week04>node ts002.js
 
 ```
 ex4)
+
 let list: Array<number> = [4, 2, 7];
 
 list.push('5');
