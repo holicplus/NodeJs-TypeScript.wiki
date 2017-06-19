@@ -16,3 +16,16 @@ week05>tsc interface001.ts
 week05>node interface001.js
 Size 10 Object
 ```
+[interface002.ts](www.naver.com)
+```
+interface LabelledValue {
+    label: string;
+}
+
+function printLabel(labelledObj: LabelledValue) {
+    console.log(labelledObj.label);
+}
+
+let myObj = {size: 10, label: "Size 10 Object"};
+printLabel(myObj);
+```
