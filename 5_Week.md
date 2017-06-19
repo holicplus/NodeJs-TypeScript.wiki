@@ -16,7 +16,7 @@ week05>tsc interface001.ts
 week05>node interface001.js
 Size 10 Object
 ```
-[interface002.ts](www.naver.com)
+예제 2번[[interface002.ts](www.naver.com)]
 ```
 interface LabelledValue {
     label: string;
