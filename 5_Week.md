@@ -1,5 +1,8 @@
 ### Interface
 구조화 하여 코드의 공통화를 통한 소스의 양을 줄이고 인자등의 제약을 줄수있는 구조
+***
+
+
 예제 1번 ([interface001.ts](www.naver.com))
 ```
 function printLabel(labelledObj: { label: string }) {
