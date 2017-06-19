@@ -1,5 +1,6 @@
 ### Interface
 구조화 하여 코드의 공통화를 통한 소스의 양을 줄이고 인자등의 제약을 줄수있는 구조
+[interface001.ts](www.naver.com)
 ```
 ex1) 
 function printLabel(labelledObj: { label: string }) {
@@ -9,6 +10,7 @@ function printLabel(labelledObj: { label: string }) {
 let myObj = {size: 10, label: "Size 10 Object"};
 printLabel(myObj);
 ```
+결과
 ```
 week05>tsc interface001.ts
 week05>node interface001.js
