@@ -127,3 +127,46 @@ week05>tsc interface005
 interface005.ts(10,34): error TS2339: Property 'clor' does not exist on type 'SquareConfig'.
 interface005.ts(18,29): error TS2345: Argument of type '{ color: string; }' is not assignable to parameter of type 'SquareConfig'. Property 'width' is missing in type '{ color: string; }'.
 ```
+
+###Generics
+Generics는 함수에서 받는 인자값의 타입을 지정하여 맞지 않는 타입으로 인하여 나올수있는 오류를 줄여주는 역할 및 필터의 역할을 가진다.
+T 는 Type , E 는 Element의 약자이다.
+```
+function identity<T>(arg: T): T {
+    return arg;
+}
+```
+위의 코드는 아래의 코드와 같다
+```
+let output = identity<string>("myString");
+```
+배열과 함께 쓰기
+```
+function loggingIdentity<T>(arg: T[]): T[] {
+    console.log(arg.length);
+    return arg;
+}
+
+function loggingIdentity<T>(arg: Array<T>): Array<T> {
+    console.log(arg.length);
+    return arg;
+}
+
+```
+함수와 함께 사용
+```
+function identity<T>(arg: T): T {
+    return arg;
+}
+
+let myIdentity: <T>(arg: T) => T = identity;
+```
+위 인터페이스를 리터럴로 사용할 수 있다.
+```
+function identity<T>(arg: T): T {
+    return arg;
+}
+
+let myIdentity: {<T>(arg: T): T} = identity;
+```
+
