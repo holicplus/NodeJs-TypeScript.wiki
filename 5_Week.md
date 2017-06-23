@@ -170,3 +170,43 @@ function identity<T>(arg: T): T {
 let myIdentity: {<T>(arg: T): T} = identity;
 ```
 
+### Generic Constraints
+인자의 경우 어떤 데이터인지 알수가 없어서 오류가 발생할수있다
+```
+function loggingIdentity<T>(arg: T): T {
+    console.log(arg.length);  // Error: T doesn't have .length
+    return arg;
+}
+```
+extends를 이용하여 해당하는 인자가 어떤 아이인지 명시하면 오류를 제어 할수있다.
+
+```
+interface Lengthwise {
+    length: number;
+}
+
+function loggingIdentity<T extends Lengthwise>(arg: T): T {
+    console.log(arg.length);  // Now we know it has a .length property, so no more error
+    return arg;
+}
+```
+하지만 기존의 데이터만 넘기는것은 동작 하지 않으며
+```
+loggingIdentity(3);  // Error, number doesn't have a .length property
+```
+필수속성을 넣어줘야 가능하다.
+
+```
+loggingIdentity({length: 10, value: 3});
+```
+### Enums
+이름 있는 상수들을 정의 할수있다.
+
+```
+enum Direction {
+    Up = 1,
+    Down,
+    Left,
+    Right
+}
+```
